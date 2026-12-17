@@ -1,9 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="164" viewBox="0 0 900 164" fill="none">
   <style>
-    @keyframes dot-pulse {
-      0%, 100% { opacity: 1; }
-      50% { opacity: 0.4; }
-    }
     @keyframes col-a {
       0%, 100% { transform: translateY(0px); }
       50% { transform: translateY(-3px); }
@@ -18,19 +14,18 @@
     }
     @keyframes rail-sweep {
       0% { transform: translateX(-200px); opacity: 0; }
-      20% { opacity: 0.55; }
-      80% { opacity: 0.55; }
+      20% { opacity: 0.5; }
+      80% { opacity: 0.5; }
       100% { transform: translateX(920px); opacity: 0; }
     }
 
-    .status-dot { animation: dot-pulse 3.2s ease-in-out infinite; }
     .tile-a { animation: col-a 5.5s ease-in-out infinite; }
     .tile-b { animation: col-b 6.4s ease-in-out 0.9s infinite; }
     .tile-c { animation: col-c 5.9s ease-in-out 1.7s infinite; }
     .top-rail { animation: rail-sweep 9s ease-in-out infinite; }
 
     @media (prefers-reduced-motion: reduce) {
-      .status-dot, .tile-a, .tile-b, .tile-c, .top-rail { animation: none; }
+      .tile-a, .tile-b, .tile-c, .top-rail { animation: none; }
     }
   </style>
 
@@ -49,7 +44,7 @@
     </mask>
     <linearGradient id="sweep-grad" x1="0" y1="0" x2="180" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#58A6FF" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#58A6FF" stop-opacity="0.8"/>
+      <stop offset="50%" stop-color="#58A6FF" stop-opacity="0.75"/>
       <stop offset="100%" stop-color="#3FB950" stop-opacity="0"/>
     </linearGradient>
     <clipPath id="card-clip">
@@ -60,31 +55,28 @@
   <!-- Crisp GitHub-Native Dark Surface -->
   <rect x="0.5" y="0.5" width="899" height="163" rx="8" fill="#0D1117" stroke="#21262D"/>
 
-  <!-- Right-Side Blueprint Grid (masked strictly away from left typography) -->
+  <!-- Subtle Right-Side Blueprint Grid -->
   <g clip-path="url(#card-clip)">
     <rect x="0" y="0" width="900" height="164" fill="url(#grid-dots)" mask="url(#dots-mask)"/>
     <rect class="top-rail" x="0" y="0.5" width="180" height="1.5" fill="url(#sweep-grad)"/>
   </g>
 
-  <!-- LEFT TYPOGRAPHY ZONE (bounded strictly within x=40..560) -->
-  <g transform="translate(40, 0)">
-    <circle class="status-dot" cx="4" cy="36" r="3" fill="#3FB950"/>
-    <text x="16" y="40" fill="#8B949E" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" letter-spacing="0.8">
-      ENGINEERING LEAD · PROJECT MANAGER
-    </text>
+  <!-- LEFT TYPOGRAPHY ZONE (absolute coordinates, zero transforms, strictly x=40..560) -->
+  <text x="40" y="39" fill="#6E7681" font-family="'Inter', 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.8">
+    ENGINEERING LEAD  /  PROJECT MANAGER
+  </text>
 
-    <text x="0" y="84" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="32" font-weight="700" letter-spacing="-0.6">
-      lazynerd-007
-    </text>
+  <text x="40" y="84" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="30" font-weight="600" letter-spacing="-0.8">
+    <tspan fill="#F0F6FC">lazynerd</tspan><tspan fill="#58A6FF">-007</tspan>
+  </text>
 
-    <text x="0" y="112" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">
-      Mobile, web &amp; backend systems — leading cross-functional teams that ship.
-    </text>
+  <text x="40" y="113" fill="#8B949E" font-family="'Inter', 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="400">
+    Mobile, web &amp; backend systems — leading cross-functional teams that ship.
+  </text>
 
-    <text x="0" y="138" fill="#6E7681" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5">
-      ts · flutter · kotlin · next · vue · svelte · node · nest · go · python · laravel
-    </text>
-  </g>
+  <text x="40" y="139" fill="#6E7681" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="10.5">
+    ts · flutter · kotlin · next · vue · svelte · node · nest · go · python · laravel
+  </text>
 
   <!-- RIGHT 3x3 ISOMETRIC LATTICE (exact painter's order, bounded within x=726..850) -->
   <g transform="translate(678, 22)">
