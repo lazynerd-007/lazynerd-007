@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="200" viewBox="0 0 900 200" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="210" viewBox="0 0 900 210" fill="none">
   <defs>
-    <linearGradient id="bg-grad" x1="0" y1="0" x2="900" y2="200" gradientUnits="userSpaceOnUse">
+    <linearGradient id="bg-grad" x1="0" y1="0" x2="900" y2="210" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#0D1117"/>
       <stop offset="55%" stop-color="#111722"/>
       <stop offset="100%" stop-color="#0D1117"/>
@@ -23,16 +23,15 @@
   </defs>
 
   <!-- Outer Frame -->
-  <rect x="0.5" y="0.5" width="899" height="199" rx="12" fill="url(#bg-grad)" stroke="#30363D"/>
-  <rect x="1" y="1" width="898" height="198" rx="11.5" fill="url(#dot-grid)"/>
-  <rect x="1" y="1" width="898" height="198" rx="11.5" fill="url(#soft-glow)"/>
+  <rect x="0.5" y="0.5" width="899" height="209" rx="12" fill="url(#bg-grad)" stroke="#30363D"/>
+  <rect x="1" y="1" width="898" height="208" rx="11.5" fill="url(#dot-grid)"/>
+  <rect x="1" y="1" width="898" height="208" rx="11.5" fill="url(#soft-glow)"/>
 
   <!-- Subtle Top Accent Hairline -->
   <rect x="1" y="1" width="898" height="2" rx="1" fill="url(#accent-line)"/>
 
   <!-- Minimal Architectural Isometric Accent (Right Side, echoing reference metrics calendar) -->
-  <g transform="translate(690, 42)" opacity="0.85">
-    <!-- Subtle isometric blocks -->
+  <g transform="translate(690, 46)" opacity="0.85">
     <polygon points="75,18 95,8 115,18 95,28" fill="#161B22" stroke="#30363D" stroke-width="1"/>
     <polygon points="75,18 95,28 95,46 75,36" fill="#0E4429" stroke="#238636" stroke-width="0.75"/>
     <polygon points="115,18 95,28 95,46 115,36" fill="#006D32" stroke="#238636" stroke-width="0.75"/>
@@ -60,10 +59,10 @@
 
   <!-- Status Pill -->
   <g transform="translate(44, 34)">
-    <rect x="0" y="0" width="292" height="24" rx="12" fill="#161B22" stroke="#30363D"/>
+    <rect x="0" y="0" width="440" height="24" rx="12" fill="#161B22" stroke="#30363D"/>
     <circle cx="14" cy="12" r="4" fill="#3FB950"/>
     <text x="26" y="16" fill="#8B949E" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="1.2">
-      ENGINEERING LEAD  ·  POLYGLOT BUILDER
+      ENGINEERING LEAD  ·  PROJECT MANAGER  ·  POLYGLOT BUILDER
     </text>
   </g>
 
@@ -73,12 +72,12 @@
   </text>
 
   <!-- Mature Tagline -->
-  <text x="44" y="132" fill="#8B949E" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="400">
-    Architecting resilient cross-platform systems &amp; leading cross-functional engineering teams.
+  <text x="44" y="132" fill="#8B949E" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400">
+    Architecting resilient cross-platform systems, managing delivery &amp; leading cross-functional teams.
   </text>
 
   <!-- Domain Tags Footer -->
-  <g transform="translate(44, 154)" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5">
+  <g transform="translate(44, 160)" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5">
     <text x="0" y="12" fill="#58A6FF">mobile</text>
     <text x="50" y="12" fill="#30363D">/</text>
     <text x="64" y="12" fill="#58A6FF">web</text>
@@ -87,6 +86,8 @@
     <text x="166" y="12" fill="#30363D">/</text>
     <text x="180" y="12" fill="#3FB950">architecture</text>
     <text x="272" y="12" fill="#30363D">/</text>
-    <text x="286" y="12" fill="#3FB950">team-leadership</text>
+    <text x="286" y="12" fill="#3FB950">project-management</text>
+    <text x="424" y="12" fill="#30363D">/</text>
+    <text x="438" y="12" fill="#D2A8FF">leadership</text>
   </g>
 </svg>

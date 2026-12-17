@@ -1,35 +1,68 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="lazynerd-007 — Engineering Lead & Polyglot Builder" width="100%" />
+  <img src="assets/banner.svg" alt="lazynerd-007 — Engineering Lead, Project Manager & Polyglot Builder" width="100%" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/lazynerd-007?tab=repositories">
+    <img src="https://img.shields.io/github/stars/lazynerd-007?affiliations=OWNER%2CCOLLABORATOR&style=flat-square&label=Total%20Stars&color=161B22&labelColor=0D1117&logo=github&logoColor=3FB950" alt="Total Stars" />
+  </a>
+  <a href="https://github.com/lazynerd-007?tab=followers">
+    <img src="https://img.shields.io/github/followers/lazynerd-007?style=flat-square&label=Followers&color=161B22&labelColor=0D1117&logo=github&logoColor=58A6FF" alt="Followers" />
+  </a>
+  <img src="https://img.shields.io/badge/Focus-Architecture%20%26%20Delivery-161B22?style=flat-square&labelColor=0D1117" alt="Focus: Architecture & Delivery" />
+  <img src="https://img.shields.io/badge/Role-Tech%20Lead%20%7C%20Project%20Manager-161B22?style=flat-square&labelColor=0D1117" alt="Role: Tech Lead | Project Manager" />
 </p>
 
 <br />
 
 ### About
 
-Technology enthusiast, polyglot engineer, and technical leader focused on building cohesive software across **mobile, web, and backend ecosystems**.
+Technology enthusiast, polyglot software engineer, and **technical project manager** dedicated to building cohesive products across **mobile, web, and backend ecosystems**.
 
-I thrive at the intersection of **pragmatic architecture** and **cross-functional leadership** — partnering with product, design, and engineering squads to turn ambiguous requirements into reliable, maintainable systems shipped at sustainable velocity.
+I operate at the intersection of **hands-on systems architecture**, **structured project delivery**, and **cross-functional team leadership** — bridging executive stakeholders, product, design, and engineering squads to move complex initiatives from ambiguity to dependable production releases.
 
 <br />
+
+### Core Competencies
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <strong>Cross-Functional Leadership</strong>
+      <strong>Cross-Functional Team Leadership</strong>
       <br /><br />
       <ul>
-        <li>Leading multidisciplinary teams across engineering, product, and design</li>
-        <li>Driving technical strategy, architecture reviews, and pragmatic delivery</li>
-        <li>Mentoring engineers and cultivating high-trust, high-ownership engineering culture</li>
+        <li>Leading multidisciplinary squads across engineering, product, QA, and design</li>
+        <li>Establishing architecture standards, code review culture, and technical mentorship</li>
+        <li>Unblocking teams, mediating technical trade-offs, and fostering high-ownership culture</li>
       </ul>
     </td>
     <td width="50%" valign="top">
-      <strong>Full-Spectrum Engineering</strong>
+      <strong>Project &amp; Delivery Management</strong>
       <br /><br />
       <ul>
-        <li>Shipping native &amp; cross-platform mobile experiences at scale</li>
-        <li>Crafting responsive, accessible modern web applications</li>
-        <li>Designing clean, resilient APIs and distributed backend services</li>
+        <li>End-to-end roadmap planning, milestone decomposition, and risk mitigation</li>
+        <li>Agile/Scrum &amp; Kanban facilitation, sprint cadence, and capacity forecasting</li>
+        <li>Stakeholder communication, scope governance, and predictable release execution</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Mobile &amp; Web Craft</strong>
+      <br /><br />
+      <ul>
+        <li>Building resilient native &amp; cross-platform mobile apps with strong UX ergonomics</li>
+        <li>Architecting modular, type-safe web frontends optimized for performance and clarity</li>
+        <li>Designing shared component systems and consistent multi-platform experiences</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <strong>Backend &amp; Systems Architecture</strong>
+      <br /><br />
+      <ul>
+        <li>Designing clean, maintainable APIs, modular monoliths, and event-driven services</li>
+        <li>Balancing developer ergonomics with runtime reliability, observability, and security</li>
+        <li>Choosing pragmatic stacks across Node.js, Go, Python, and PHP ecosystems</li>
       </ul>
     </td>
   </tr>
@@ -40,6 +73,15 @@ I thrive at the intersection of **pragmatic architecture** and **cross-functiona
 </p>
 
 ### Mastered Technologies
+
+#### Languages & Core
+<p>
+  <img src="https://img.shields.io/badge/TypeScript-161B22?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Kotlin-161B22?style=for-the-badge&logo=kotlin&logoColor=7F52FF" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/Go-161B22?style=for-the-badge&logo=go&logoColor=00ADD8" alt="Go" />
+  <img src="https://img.shields.io/badge/Python-161B22?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
+  <img src="https://img.shields.io/badge/Dart-161B22?style=for-the-badge&logo=dart&logoColor=0175C2" alt="Dart" />
+</p>
 
 #### Mobile & Cross-Platform
 <p>
@@ -58,13 +100,28 @@ I thrive at the intersection of **pragmatic architecture** and **cross-functiona
   <img src="https://img.shields.io/badge/Svelte-161B22?style=for-the-badge&logo=svelte&logoColor=FF3E00" alt="Svelte" />
 </p>
 
-#### Backend & Systems
+#### Backend & Runtimes
 <p>
+  <img src="https://img.shields.io/badge/Node.js-161B22?style=for-the-badge&logo=nodedotjs&logoColor=339933" alt="Node.js" />
+  <img src="https://img.shields.io/badge/NestJS-161B22?style=for-the-badge&logo=nestjs&logoColor=E0234E" alt="NestJS" />
+  <img src="https://img.shields.io/badge/AdonisJS-161B22?style=for-the-badge&logo=adonisjs&logoColor=5A45FF" alt="AdonisJS" />
+  <img src="https://img.shields.io/badge/Laravel-161B22?style=for-the-badge&logo=laravel&logoColor=FF2D20" alt="Laravel" />
   <img src="https://img.shields.io/badge/Go-161B22?style=for-the-badge&logo=go&logoColor=00ADD8" alt="Go" />
   <img src="https://img.shields.io/badge/Python-161B22?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
-  <img src="https://img.shields.io/badge/Laravel-161B22?style=for-the-badge&logo=laravel&logoColor=FF2D20" alt="Laravel" />
-  <img src="https://img.shields.io/badge/AdonisJS-161B22?style=for-the-badge&logo=adonisjs&logoColor=5A45FF" alt="AdonisJS" />
 </p>
+
+<p align="center">
+  <img src="assets/divider.svg" alt="" width="100%" />
+</p>
+
+### Delivery & Operating Cadence
+
+| Phase | Focus | Key Outcomes |
+| :--- | :--- | :--- |
+| **01 · Discovery & Alignment** | Problem framing, stakeholder interviews, constraint mapping | Clear scope boundaries, success metrics, and shared product context |
+| **02 · Architecture & Planning** | System design, RFCs, stack selection, milestone breakdown | De-risked technical blueprints and realistic delivery timelines |
+| **03 · Iterative Execution** | Tight feedback loops, disciplined PR reviews, CI/CD automation | Predictable shipping cadence without accumulating silent tech debt |
+| **04 · Stewardship & Scale** | Telemetry, retrospectives, documentation, team enablement | Resilient production systems and autonomous, confident teams |
 
 <p align="center">
   <img src="assets/divider.svg" alt="" width="100%" />
@@ -78,10 +135,16 @@ I thrive at the intersection of **pragmatic architecture** and **cross-functiona
       <img src="metrics/left.svg" alt="GitHub Overview, Coding Habits & Mastered Topics" width="100%" />
     </td>
     <td width="50%" valign="top">
-      <img src="metrics/right.svg" alt="Contributions Calendar, Most Used Languages & Activity" width="100%" />
+      <img src="metrics/right.svg" alt="Contributions Calendar, Most Used Languages & Follow-up" width="100%" />
     </td>
   </tr>
 </table>
+
+### Repository Statistics & Pinned Work
+
+<p align="center">
+  <img src="metrics/repos.svg" alt="Repository Statistics, Stargazers & Pinned Repositories" width="100%" />
+</p>
 
 <p align="center">
   <img src="assets/divider.svg" alt="" width="100%" />
@@ -89,16 +152,19 @@ I thrive at the intersection of **pragmatic architecture** and **cross-functiona
 
 ### Engineering Principles
 
-- **Clarity over cleverness** — Code is read far more often than it is written; favor readable, composable abstractions that any teammate can reason about under pressure.
-- **Right tool for the problem** — Frameworks and languages are levers, not identities. Choose based on team velocity, operational reliability, and long-term maintainability.
-- **Cross-functional alignment** — Great software happens when engineering, design, and product share context early and own outcomes together.
-- **Sustainable velocity** — Invest in clean architecture, automated workflows, and thoughtful code reviews so teams move faster next quarter, not just this sprint.
+- **Clarity over cleverness** — Code is read far more often than it is written; favor explicit, composable abstractions that any teammate can reason about under pressure.
+- **Right tool for the problem** — Frameworks and languages are levers, not identities. Choose based on domain fit, team fluency, and long-term operational cost.
+- **Cross-functional alignment** — Durable products emerge when engineering, product, and design share context early and own business outcomes together.
+- **Sustainable velocity** — Strong project governance, automated pipelines, and honest retrospectives let teams move faster next quarter, not just this sprint.
 
 <br />
 
 <p align="center">
   <a href="https://github.com/lazynerd-007">
     <img src="https://img.shields.io/badge/GitHub-lazynerd--007-161B22?style=flat-square&logo=github&logoColor=E6EDF3" alt="GitHub" />
+  </a>
+  <a href="https://github.com/lazynerd-007?tab=repositories">
+    <img src="https://img.shields.io/badge/Repositories-Explore-161B22?style=flat-square&logo=git&logoColor=3FB950" alt="Repositories" />
   </a>
   <!-- Uncomment and update with your personal links:
   <a href="https://linkedin.com/in/your-handle">

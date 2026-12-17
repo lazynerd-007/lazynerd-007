@@ -33,6 +33,7 @@ jobs:
           config_timezone: UTC
           config_display: regular
           config_twemoji: no
+          plugin_lines: yes
           plugin_habits: yes
           plugin_habits_from: 200
           plugin_habits_days: 14
@@ -44,7 +45,7 @@ jobs:
           plugin_topics_sort: stars
           plugin_topics_limit: 0
 
-      - name: Generate Isometric Calendar, Languages & Activity (Right Panel)
+      - name: Generate Isometric Calendar, Languages & Follow-up (Right Panel)
         uses: lowlighter/metrics@latest
         with:
           filename: metrics/right.svg
@@ -63,3 +64,21 @@ jobs:
           plugin_languages_details: bytes-size, percentage
           plugin_followup: yes
           plugin_followup_sections: repositories, user
+
+      - name: Generate Repository Statistics & Pinned Projects (Full Width)
+        uses: lowlighter/metrics@latest
+        with:
+          filename: metrics/repos.svg
+          token: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
+          user: lazynerd-007
+          template: classic
+          base: repositories
+          config_timezone: UTC
+          config_display: large
+          config_twemoji: no
+          plugin_repositories: yes
+          plugin_repositories_pinned: 4
+          plugin_repositories_random: 0
+          plugin_repositories_order: stars
+          plugin_stargazers: yes
+          plugin_stargazers_charts_type: chartist

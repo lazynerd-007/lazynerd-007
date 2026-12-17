@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="145" viewBox="0 0 900 145" fill="none">
+  <rect x="0.5" y="0.5" width="899" height="144" rx="10" fill="#0D1117" stroke="#30363D"/>
+  <text x="28" y="38" fill="#58A6FF" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">
+    Repository Statistics &amp; Pinned Projects
+  </text>
+  <text x="28" y="66" fill="#8B949E" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5">
+    Auto-generated via GitHub Actions (lowlighter/metrics). Push to main or trigger the "GitHub Metrics" workflow
+  </text>
+  <text x="28" y="86" fill="#8B949E" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5">
+    to populate live repository totals, stars, forks, stargazer history, and pinned repository cards.
+  </text>
+  <rect x="28" y="108" width="180" height="6" rx="3" fill="#1F6FEB"/>
+  <rect x="216" y="108" width="140" height="6" rx="3" fill="#238636"/>
+  <rect x="364" y="108" width="95" height="6" rx="3" fill="#8957E5"/>
+  <rect x="467" y="108" width="60" height="6" rx="3" fill="#30363D"/>
+</svg>
