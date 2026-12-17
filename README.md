@@ -54,13 +54,7 @@ Most days are split between system design, unblocking engineers, keeping roadmap
   <img src="assets/divider.svg" alt="" width="100%" />
 </p>
 
-#### 3D Contributions Calendar
-
-<p align="center">
-  <img src="profile-3d-contrib/profile-night-green.svg" alt="3D Contributions Calendar" width="100%" />
-</p>
-
-#### Most Used Languages & Activity
+#### Activity, 3D Contributions & Languages
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lazynerd-007&layout=donut&langs_count=8&theme=github_dark&bg_color=0D1117&border_color=21262D&title_color=58A6FF&text_color=8B949E" alt="Most Used Languages Gauge" />
@@ -72,7 +66,7 @@ Most days are split between system design, unblocking engineers, keeping roadmap
       <img src="metrics/left.svg" alt="Overview, Lines of Code, Coding Habits & Mastered Topics" width="100%" />
     </td>
     <td width="50%" valign="top">
-      <img src="metrics/right.svg" alt="Isometric Contributions Calendar, Languages & PR/Issue Follow-up" width="100%" />
+      <img src="metrics/right.svg" alt="Compact 3D Isometric Contributions Calendar, Languages & PR/Issue Follow-up" width="100%" />
     </td>
   </tr>
 </table>
