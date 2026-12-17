@@ -1,0 +1,65 @@
+name: GitHub Metrics
+
+on:
+  schedule:
+    # Runs daily at 00:00 UTC
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+      - master
+    paths:
+      - ".github/workflows/metrics.yml"
+      - "README.md"
+
+permissions:
+  contents: write
+
+jobs:
+  github-metrics:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Generate Overview, Coding Habits & Mastered Topics (Left Panel)
+        uses: lowlighter/metrics@latest
+        with:
+          filename: metrics/left.svg
+          # Add a classic Personal Access Token as repository secret METRICS_TOKEN
+          # (scopes: read:user, repo) for full private/org metrics; falls back to GITHUB_TOKEN.
+          token: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
+          user: lazynerd-007
+          template: classic
+          base: header, activity, community, repositories, metadata
+          config_timezone: UTC
+          config_display: regular
+          config_twemoji: no
+          plugin_habits: yes
+          plugin_habits_from: 200
+          plugin_habits_days: 14
+          plugin_habits_facts: yes
+          plugin_habits_charts: yes
+          plugin_habits_charts_type: classic
+          plugin_topics: yes
+          plugin_topics_mode: mastered
+          plugin_topics_sort: stars
+          plugin_topics_limit: 0
+
+      - name: Generate Isometric Calendar, Languages & Activity (Right Panel)
+        uses: lowlighter/metrics@latest
+        with:
+          filename: metrics/right.svg
+          token: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
+          user: lazynerd-007
+          template: classic
+          base: ""
+          config_timezone: UTC
+          config_display: regular
+          config_twemoji: no
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: half-year
+          plugin_languages: yes
+          plugin_languages_limit: 8
+          plugin_languages_sections: most-used
+          plugin_languages_details: bytes-size, percentage
+          plugin_followup: yes
+          plugin_followup_sections: repositories, user

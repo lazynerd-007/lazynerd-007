@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="200" viewBox="0 0 900 200" fill="none">
+  <defs>
+    <linearGradient id="bg-grad" x1="0" y1="0" x2="900" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="55%" stop-color="#111722"/>
+      <stop offset="100%" stop-color="#0D1117"/>
+    </linearGradient>
+    <linearGradient id="accent-line" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#30363D" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#58A6FF" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#3FB950" stop-opacity="0.8"/>
+      <stop offset="80%" stop-color="#58A6FF" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#30363D" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dot-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#30363D" fill-opacity="0.45"/>
+    </pattern>
+    <radialGradient id="soft-glow" cx="78%" cy="30%" r="42%">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0.10"/>
+      <stop offset="60%" stop-color="#3FB950" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Outer Frame -->
+  <rect x="0.5" y="0.5" width="899" height="199" rx="12" fill="url(#bg-grad)" stroke="#30363D"/>
+  <rect x="1" y="1" width="898" height="198" rx="11.5" fill="url(#dot-grid)"/>
+  <rect x="1" y="1" width="898" height="198" rx="11.5" fill="url(#soft-glow)"/>
+
+  <!-- Subtle Top Accent Hairline -->
+  <rect x="1" y="1" width="898" height="2" rx="1" fill="url(#accent-line)"/>
+
+  <!-- Minimal Architectural Isometric Accent (Right Side, echoing reference metrics calendar) -->
+  <g transform="translate(690, 42)" opacity="0.85">
+    <!-- Subtle isometric blocks -->
+    <polygon points="75,18 95,8 115,18 95,28" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+    <polygon points="75,18 95,28 95,46 75,36" fill="#0E4429" stroke="#238636" stroke-width="0.75"/>
+    <polygon points="115,18 95,28 95,46 115,36" fill="#006D32" stroke="#238636" stroke-width="0.75"/>
+
+    <polygon points="48,32 68,22 88,32 68,42" fill="#26A641" stroke="#3FB950" stroke-width="0.75"/>
+    <polygon points="48,32 68,42 68,74 48,64" fill="#006D32" stroke="#238636" stroke-width="0.75"/>
+    <polygon points="88,32 68,42 68,74 88,64" fill="#0E4429" stroke="#238636" stroke-width="0.75"/>
+
+    <polygon points="102,32 122,22 142,32 122,42" fill="#39D353" stroke="#56D364" stroke-width="0.75"/>
+    <polygon points="102,32 122,42 122,86 102,76" fill="#26A641" stroke="#3FB950" stroke-width="0.75"/>
+    <polygon points="142,32 122,42 122,86 142,76" fill="#006D32" stroke="#238636" stroke-width="0.75"/>
+
+    <polygon points="75,58 95,48 115,58 95,68" fill="#58A6FF" fill-opacity="0.85" stroke="#79C0FF" stroke-width="0.75"/>
+    <polygon points="75,58 95,68 95,98 75,88" fill="#1F6FEB" stroke="#388BFD" stroke-width="0.75"/>
+    <polygon points="115,58 95,68 95,98 115,88" fill="#113A75" stroke="#1F6FEB" stroke-width="0.75"/>
+
+    <polygon points="21,62 41,52 61,62 41,72" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+    <polygon points="21,62 41,72 41,92 21,82" fill="#161B22" stroke="#30363D" stroke-width="0.75"/>
+    <polygon points="61,62 41,72 41,92 61,82" fill="#0D1117" stroke="#30363D" stroke-width="0.75"/>
+
+    <polygon points="129,62 149,52 169,62 149,72" fill="#21262D" stroke="#30363D" stroke-width="1"/>
+    <polygon points="129,62 149,72 149,90 129,80" fill="#161B22" stroke="#30363D" stroke-width="0.75"/>
+    <polygon points="169,62 149,72 149,90 169,80" fill="#0D1117" stroke="#30363D" stroke-width="0.75"/>
+  </g>
+
+  <!-- Status Pill -->
+  <g transform="translate(44, 34)">
+    <rect x="0" y="0" width="292" height="24" rx="12" fill="#161B22" stroke="#30363D"/>
+    <circle cx="14" cy="12" r="4" fill="#3FB950"/>
+    <text x="26" y="16" fill="#8B949E" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="1.2">
+      ENGINEERING LEAD  ·  POLYGLOT BUILDER
+    </text>
+  </g>
+
+  <!-- Handle / Name -->
+  <text x="44" y="102" fill="#E6EDF3" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="36" font-weight="700" letter-spacing="-0.6">
+    lazynerd-007
+  </text>
+
+  <!-- Mature Tagline -->
+  <text x="44" y="132" fill="#8B949E" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="400">
+    Architecting resilient cross-platform systems &amp; leading cross-functional engineering teams.
+  </text>
+
+  <!-- Domain Tags Footer -->
+  <g transform="translate(44, 154)" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5">
+    <text x="0" y="12" fill="#58A6FF">mobile</text>
+    <text x="50" y="12" fill="#30363D">/</text>
+    <text x="64" y="12" fill="#58A6FF">web</text>
+    <text x="94" y="12" fill="#30363D">/</text>
+    <text x="108" y="12" fill="#58A6FF">backend</text>
+    <text x="166" y="12" fill="#30363D">/</text>
+    <text x="180" y="12" fill="#3FB950">architecture</text>
+    <text x="272" y="12" fill="#30363D">/</text>
+    <text x="286" y="12" fill="#3FB950">team-leadership</text>
+  </g>
+</svg>
