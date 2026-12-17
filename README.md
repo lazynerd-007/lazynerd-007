@@ -9,7 +9,7 @@
   <a href="https://github.com/lazynerd-007?tab=followers">
     <img src="https://img.shields.io/github/followers/lazynerd-007?style=flat-square&label=Followers&color=161B22&labelColor=0D1117&logo=github&logoColor=58A6FF" alt="Followers" />
   </a>
-  <img src="https://img.shields.io/badge/Focus-Architecture%20%26%20Delivery-161B22?style=flat-square&labelColor=0D1117" alt="Focus: Architecture & Delivery" />
+  <img src="https://img.shields.io/badge/Collabs-Open%20to%20Build-161B22?style=flat-square&labelColor=0D1117&logo=git&logoColor=3FB950" alt="Collabs: Open to Build" />
   <img src="https://img.shields.io/badge/Role-Tech%20Lead%20%7C%20Project%20Manager-161B22?style=flat-square&labelColor=0D1117" alt="Role: Tech Lead | Project Manager" />
 </p>
 
@@ -19,7 +19,15 @@
 
 Technology enthusiast, polyglot software engineer, and **technical project manager** dedicated to building cohesive products across **mobile, web, and backend ecosystems**.
 
-I operate at the intersection of **hands-on systems architecture**, **structured project delivery**, and **cross-functional team leadership** — bridging executive stakeholders, product, design, and engineering squads to move complex initiatives from ambiguity to dependable production releases.
+I live by a simple philosophy behind the handle: *lazy enough to automate anything repetitive, nerdy enough to enjoy untangling complex systems.* I operate at the intersection of **hands-on architecture**, **structured project delivery**, and **cross-functional leadership** — turning ambitious roadmaps into calm, dependable production releases.
+
+<br />
+
+### Strong Suit & Field Notes
+
+<p align="center">
+  <img src="assets/strong-suit.svg" alt="Strong Suits & lazynerd-007 Field Notes" width="100%" />
+</p>
 
 <br />
 
@@ -127,24 +135,59 @@ I operate at the intersection of **hands-on systems architecture**, **structured
   <img src="assets/divider.svg" alt="" width="100%" />
 </p>
 
-### Engineering Telemetry & Activity
+### Engineering Telemetry, Lines of Code & Activity
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="metrics/left.svg" alt="GitHub Overview, Coding Habits & Mastered Topics" width="100%" />
+      <img src="metrics/left.svg" alt="GitHub Overview, Lines of Code, Coding Habits & Mastered Topics" width="100%" />
     </td>
     <td width="50%" valign="top">
-      <img src="metrics/right.svg" alt="Contributions Calendar, Most Used Languages & Follow-up" width="100%" />
+      <img src="metrics/right.svg" alt="Contributions Calendar, Most Used Languages & PR/Issue Collabs" width="100%" />
     </td>
   </tr>
 </table>
 
-### Repository Statistics & Pinned Work
+### Repository Statistics, Code Footprint & Collaborations
 
 <p align="center">
-  <img src="metrics/repos.svg" alt="Repository Statistics, Stargazers & Pinned Repositories" width="100%" />
+  <img src="metrics/repos.svg" alt="Repository Statistics, Lines of Code, Stargazers & Recent Collaborations" width="100%" />
 </p>
+
+<p align="center">
+  <img src="assets/divider.svg" alt="" width="100%" />
+</p>
+
+### Collaborations & Open to Build
+
+Always keen to pair with thoughtful builders, founders, and teams on work that actually ships:
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Open Source &amp; Tooling</strong>
+      <br />
+      <sub>Developer utilities, cross-platform starter kits, CLI tools, and polyglot experiments across Flutter, TypeScript, Go, and NestJS.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <strong>Architecture &amp; Product Builds</strong>
+      <br />
+      <sub>Greenfield mobile/web platforms, API modernization, and rescuing high-stakes roadmaps that need calm technical leadership.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Cross-Functional Mentorship</strong>
+      <br />
+      <sub>Helping engineers level up into staff/lead roles and helping teams build healthy sprint, RFC, and code-review rituals.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <strong>Side Quests &amp; Bold Ideas</strong>
+      <br />
+      <sub>If it solves a real annoyance or teaches us something worth knowing, I'm probably interested — just don't ask me to deploy it at 5 PM on a Friday.</sub>
+    </td>
+  </tr>
+</table>
 
 <p align="center">
   <img src="assets/divider.svg" alt="" width="100%" />

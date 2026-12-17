@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="460" height="160" viewBox="0 0 460 160" fill="none">
   <rect x="0.5" y="0.5" width="459" height="159" rx="10" fill="#0D1117" stroke="#30363D"/>
   <text x="24" y="40" fill="#58A6FF" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">
-    Overview &amp; Coding Habits
+    Overview, Lines of Code &amp; Coding Habits
   </text>
   <text x="24" y="68" fill="#8B949E" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5">
     Auto-generated via GitHub Actions (lowlighter/metrics).
@@ -10,7 +10,7 @@
     Push to main or run the "GitHub Metrics" workflow to render
   </text>
   <text x="24" y="112" fill="#8B949E" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5">
-    live activity, commit rhythm, and mastered topics.
+    live lines added/removed, commit rhythm, and mastered topics.
   </text>
   <rect x="24" y="128" width="120" height="6" rx="3" fill="#238636"/>
   <rect x="150" y="128" width="60" height="6" rx="3" fill="#1F6FEB"/>

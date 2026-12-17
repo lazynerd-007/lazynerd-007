@@ -20,7 +20,7 @@ jobs:
   github-metrics:
     runs-on: ubuntu-latest
     steps:
-      - name: Generate Overview, Coding Habits & Mastered Topics (Left Panel)
+      - name: Generate Overview, Lines of Code, Coding Habits & Topics (Left Panel)
         uses: lowlighter/metrics@latest
         with:
           filename: metrics/left.svg
@@ -45,7 +45,7 @@ jobs:
           plugin_topics_sort: stars
           plugin_topics_limit: 0
 
-      - name: Generate Isometric Calendar, Languages & Follow-up (Right Panel)
+      - name: Generate Isometric Calendar, Languages & PR/Issue Collabs (Right Panel)
         uses: lowlighter/metrics@latest
         with:
           filename: metrics/right.svg
@@ -65,7 +65,7 @@ jobs:
           plugin_followup: yes
           plugin_followup_sections: repositories, user
 
-      - name: Generate Repository Statistics & Pinned Projects (Full Width)
+      - name: Generate Repo Stats, Lines of Code & Collaboration Activity (Full Width)
         uses: lowlighter/metrics@latest
         with:
           filename: metrics/repos.svg
@@ -76,9 +76,14 @@ jobs:
           config_timezone: UTC
           config_display: large
           config_twemoji: no
+          plugin_lines: yes
           plugin_repositories: yes
           plugin_repositories_pinned: 4
           plugin_repositories_random: 0
           plugin_repositories_order: stars
           plugin_stargazers: yes
           plugin_stargazers_charts_type: chartist
+          plugin_activity: yes
+          plugin_activity_limit: 5
+          plugin_activity_load: 300
+          plugin_activity_filter: pr, review, release
