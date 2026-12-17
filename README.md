@@ -20,7 +20,8 @@ Most days are split between system design, unblocking engineers, keeping roadmap
 | :--- | :--- | :--- |
 | **Mobile** | Native and cross-platform apps built for real devices, not just emulators | `Flutter` `Kotlin` `React Native` `.NET MAUI` `Ionic` |
 | **Web** | Type-safe, fast interfaces and shared component systems | `TypeScript` `React` `Next.js` `Vue` `Svelte` |
-| **Backend** | Clean APIs, pragmatic architectures, and services that don't wake people up at 3 AM | `Node.js` `NestJS` `AdonisJS` `Go` `Python` `Laravel` |
+| **Backend** | Clean APIs, pragmatic architectures, and services that don't wake people up at 3 AM | `TypeScript` `Node.js` `NestJS` `AdonisJS` `Go` `Python` `Laravel` |
+| **Tooling & Runtime** | Fast developer workflows, containerized environments, and reproducible builds | `Bun` `npm` `Docker` |
 | **Leadership & PM** | Cross-functional squad leadership, technical project management, scope calls, and delivery | Roadmaps · Architecture Reviews · Mentoring · Shipping |
 
 <br />
@@ -44,13 +45,26 @@ Most days are split between system design, unblocking engineers, keeping roadmap
   <img src="https://img.shields.io/badge/Go-0D1117?style=flat-square&logo=go&logoColor=00ADD8" alt="Go" />
   <img src="https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=3776AB" alt="Python" />
   <img src="https://img.shields.io/badge/Laravel-0D1117?style=flat-square&logo=laravel&logoColor=FF2D20" alt="Laravel" />
+  <img src="https://img.shields.io/badge/npm-0D1117?style=flat-square&logo=npm&logoColor=CB3837" alt="npm" />
+  <img src="https://img.shields.io/badge/Bun-0D1117?style=flat-square&logo=bun&logoColor=FBF0DF" alt="Bun" />
+  <img src="https://img.shields.io/badge/Docker-0D1117?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker" />
 </p>
 
 <p align="center">
   <img src="assets/divider.svg" alt="" width="100%" />
 </p>
 
-#### Activity, Lines of Code & Habits
+#### 3D Contributions Calendar
+
+<p align="center">
+  <img src="profile-3d-contrib/profile-night-green.svg" alt="3D Contributions Calendar" width="100%" />
+</p>
+
+#### Most Used Languages & Activity
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lazynerd-007&layout=donut&langs_count=8&theme=github_dark&bg_color=0D1117&border_color=21262D&title_color=58A6FF&text_color=8B949E" alt="Most Used Languages Gauge" />
+</p>
 
 <table>
   <tr>
@@ -58,7 +72,7 @@ Most days are split between system design, unblocking engineers, keeping roadmap
       <img src="metrics/left.svg" alt="Overview, Lines of Code, Coding Habits & Mastered Topics" width="100%" />
     </td>
     <td width="50%" valign="top">
-      <img src="metrics/right.svg" alt="Contributions Calendar, Most Used Languages & PR/Issue Follow-up" width="100%" />
+      <img src="metrics/right.svg" alt="Isometric Contributions Calendar, Languages & PR/Issue Follow-up" width="100%" />
     </td>
   </tr>
 </table>

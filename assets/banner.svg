@@ -74,8 +74,8 @@
     Mobile, web &amp; backend systems — leading cross-functional teams that ship.
   </text>
 
-  <text x="40" y="139" fill="#6E7681" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="10.5">
-    ts · flutter · kotlin · next · vue · svelte · node · nest · go · python · laravel
+  <text x="40" y="139" fill="#6E7681" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="10">
+    ts · flutter · kotlin · next · vue · svelte · node · nest · bun · docker · go · python
   </text>
 
   <!-- RIGHT 3x3 ISOMETRIC LATTICE (exact painter's order, bounded within x=726..850) -->
