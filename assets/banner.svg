@@ -1,191 +1,142 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="210" viewBox="0 0 900 210" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="164" viewBox="0 0 900 164" fill="none">
   <style>
-    @keyframes pulse-ring {
-      0% { transform: scale(1); opacity: 0.75; }
-      70% { transform: scale(2.3); opacity: 0; }
-      100% { transform: scale(2.3); opacity: 0; }
+    @keyframes dot-pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.4; }
     }
-    @keyframes float-slow {
+    @keyframes col-a {
       0%, 100% { transform: translateY(0px); }
-      50% { transform: translateY(-4.5px); }
+      50% { transform: translateY(-3px); }
     }
-    @keyframes float-med {
+    @keyframes col-b {
       0%, 100% { transform: translateY(0px); }
-      50% { transform: translateY(-6px); }
+      50% { transform: translateY(-2.5px); }
     }
-    @keyframes float-gentle {
+    @keyframes col-c {
       0%, 100% { transform: translateY(0px); }
-      50% { transform: translateY(-3.5px); }
+      50% { transform: translateY(-3px); }
     }
-    @keyframes beam-sweep {
-      0% { transform: translateX(-320px); opacity: 0; }
-      15% { opacity: 0.9; }
-      85% { opacity: 0.9; }
-      100% { transform: translateX(960px); opacity: 0; }
-    }
-    @keyframes cursor-blink {
-      0%, 49% { opacity: 1; }
-      50%, 100% { opacity: 0; }
-    }
-    @keyframes fade-up {
-      0% { opacity: 0; transform: translateY(6px); }
-      100% { opacity: 1; transform: translateY(0px); }
-    }
-    @keyframes glow-breathe {
-      0%, 100% { opacity: 0.7; }
-      50% { opacity: 1; }
+    @keyframes rail-sweep {
+      0% { transform: translateX(-200px); opacity: 0; }
+      20% { opacity: 0.55; }
+      80% { opacity: 0.55; }
+      100% { transform: translateX(920px); opacity: 0; }
     }
 
-    .status-ring {
-      transform-box: fill-box;
-      transform-origin: center;
-      animation: pulse-ring 2.6s cubic-bezier(0.22, 1, 0.36, 1) infinite;
-    }
-    .iso-1 { animation: float-gentle 5.2s ease-in-out infinite; }
-    .iso-2 { animation: float-slow 6.0s ease-in-out 0.6s infinite; }
-    .iso-3 { animation: float-med 5.6s ease-in-out 1.2s infinite; }
-    .iso-4 { animation: float-med 6.4s ease-in-out 0.3s infinite; }
-    .iso-5 { animation: float-gentle 5.8s ease-in-out 1.5s infinite; }
-    .iso-6 { animation: float-slow 6.2s ease-in-out 0.9s infinite; }
-
-    .accent-beam {
-      animation: beam-sweep 7.5s ease-in-out infinite;
-    }
-    .cursor {
-      animation: cursor-blink 1.2s step-end infinite;
-    }
-    .ambient-glow {
-      animation: glow-breathe 6s ease-in-out infinite;
-    }
-    .reveal-1 { animation: fade-up 0.6s ease-out both; }
-    .reveal-2 { animation: fade-up 0.6s ease-out 0.15s both; }
-    .reveal-3 { animation: fade-up 0.6s ease-out 0.3s both; }
+    .status-dot { animation: dot-pulse 3.2s ease-in-out infinite; }
+    .tile-a { animation: col-a 5.5s ease-in-out infinite; }
+    .tile-b { animation: col-b 6.4s ease-in-out 0.9s infinite; }
+    .tile-c { animation: col-c 5.9s ease-in-out 1.7s infinite; }
+    .top-rail { animation: rail-sweep 9s ease-in-out infinite; }
 
     @media (prefers-reduced-motion: reduce) {
-      .status-ring, .iso-1, .iso-2, .iso-3, .iso-4, .iso-5, .iso-6,
-      .accent-beam, .cursor, .ambient-glow, .reveal-1, .reveal-2, .reveal-3 {
-        animation: none;
-      }
+      .status-dot, .tile-a, .tile-b, .tile-c, .top-rail { animation: none; }
     }
   </style>
 
   <defs>
-    <linearGradient id="bg-grad" x1="0" y1="0" x2="900" y2="210" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0D1117"/>
-      <stop offset="55%" stop-color="#111722"/>
-      <stop offset="100%" stop-color="#0D1117"/>
+    <pattern id="grid-dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="0.85" fill="#30363D" fill-opacity="0.45"/>
+    </pattern>
+    <linearGradient id="dots-mask-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="62%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="82%" stop-color="#FFFFFF" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="1"/>
     </linearGradient>
-    <linearGradient id="accent-line" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#30363D" stop-opacity="0"/>
-      <stop offset="20%" stop-color="#58A6FF" stop-opacity="0.45"/>
-      <stop offset="50%" stop-color="#3FB950" stop-opacity="0.55"/>
-      <stop offset="80%" stop-color="#58A6FF" stop-opacity="0.35"/>
-      <stop offset="100%" stop-color="#30363D" stop-opacity="0"/>
-    </linearGradient>
-    <linearGradient id="beam-grad" x1="0" y1="0" x2="240" y2="0" gradientUnits="userSpaceOnUse">
+    <mask id="dots-mask">
+      <rect x="0" y="0" width="900" height="164" fill="url(#dots-mask-grad)"/>
+    </mask>
+    <linearGradient id="sweep-grad" x1="0" y1="0" x2="180" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#58A6FF" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#79C0FF" stop-opacity="0.95"/>
-      <stop offset="75%" stop-color="#3FB950" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#58A6FF" stop-opacity="0.8"/>
       <stop offset="100%" stop-color="#3FB950" stop-opacity="0"/>
     </linearGradient>
-    <pattern id="dot-grid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" fill="#30363D" fill-opacity="0.45"/>
-    </pattern>
-    <radialGradient id="soft-glow" cx="78%" cy="35%" r="44%">
-      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0.12"/>
-      <stop offset="60%" stop-color="#3FB950" stop-opacity="0.05"/>
-      <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
-    </radialGradient>
-    <clipPath id="frame-clip">
-      <rect x="1" y="1" width="898" height="208" rx="11.5"/>
+    <clipPath id="card-clip">
+      <rect x="1" y="1" width="898" height="162" rx="7.5"/>
     </clipPath>
   </defs>
 
-  <!-- Outer Frame -->
-  <rect x="0.5" y="0.5" width="899" height="209" rx="12" fill="url(#bg-grad)" stroke="#30363D"/>
-  <rect x="1" y="1" width="898" height="208" rx="11.5" fill="url(#dot-grid)"/>
-  <rect class="ambient-glow" x="1" y="1" width="898" height="208" rx="11.5" fill="url(#soft-glow)"/>
+  <!-- Crisp GitHub-Native Dark Surface -->
+  <rect x="0.5" y="0.5" width="899" height="163" rx="8" fill="#0D1117" stroke="#21262D"/>
 
-  <!-- Subtle Top Accent Hairline + Gliding Light Beam -->
-  <g clip-path="url(#frame-clip)">
-    <rect x="1" y="1" width="898" height="2" fill="url(#accent-line)"/>
-    <rect class="accent-beam" x="0" y="1" width="240" height="2" fill="url(#beam-grad)"/>
+  <!-- Right-Side Blueprint Grid (masked strictly away from left typography) -->
+  <g clip-path="url(#card-clip)">
+    <rect x="0" y="0" width="900" height="164" fill="url(#grid-dots)" mask="url(#dots-mask)"/>
+    <rect class="top-rail" x="0" y="0.5" width="180" height="1.5" fill="url(#sweep-grad)"/>
   </g>
 
-  <!-- Animated Architectural Isometric Accent (Right Side) -->
-  <g transform="translate(690, 46)" opacity="0.9">
-    <g class="iso-1">
-      <polygon points="75,18 95,8 115,18 95,28" fill="#161B22" stroke="#30363D" stroke-width="1"/>
-      <polygon points="75,18 95,28 95,46 75,36" fill="#0E4429" stroke="#238636" stroke-width="0.75"/>
-      <polygon points="115,18 95,28 95,46 115,36" fill="#006D32" stroke="#238636" stroke-width="0.75"/>
-    </g>
-
-    <g class="iso-2">
-      <polygon points="48,32 68,22 88,32 68,42" fill="#26A641" stroke="#3FB950" stroke-width="0.75"/>
-      <polygon points="48,32 68,42 68,74 48,64" fill="#006D32" stroke="#238636" stroke-width="0.75"/>
-      <polygon points="88,32 68,42 68,74 88,64" fill="#0E4429" stroke="#238636" stroke-width="0.75"/>
-    </g>
-
-    <g class="iso-3">
-      <polygon points="102,32 122,22 142,32 122,42" fill="#39D353" stroke="#56D364" stroke-width="0.75"/>
-      <polygon points="102,32 122,42 122,86 102,76" fill="#26A641" stroke="#3FB950" stroke-width="0.75"/>
-      <polygon points="142,32 122,42 122,86 142,76" fill="#006D32" stroke="#238636" stroke-width="0.75"/>
-    </g>
-
-    <g class="iso-4">
-      <polygon points="75,58 95,48 115,58 95,68" fill="#58A6FF" fill-opacity="0.88" stroke="#79C0FF" stroke-width="0.75"/>
-      <polygon points="75,58 95,68 95,98 75,88" fill="#1F6FEB" stroke="#388BFD" stroke-width="0.75"/>
-      <polygon points="115,58 95,68 95,98 115,88" fill="#113A75" stroke="#1F6FEB" stroke-width="0.75"/>
-    </g>
-
-    <g class="iso-5">
-      <polygon points="21,62 41,52 61,62 41,72" fill="#161B22" stroke="#30363D" stroke-width="1"/>
-      <polygon points="21,62 41,72 41,92 21,82" fill="#161B22" stroke="#30363D" stroke-width="0.75"/>
-      <polygon points="61,62 41,72 41,92 61,82" fill="#0D1117" stroke="#30363D" stroke-width="0.75"/>
-    </g>
-
-    <g class="iso-6">
-      <polygon points="129,62 149,52 169,62 149,72" fill="#21262D" stroke="#30363D" stroke-width="1"/>
-      <polygon points="129,62 149,72 149,90 129,80" fill="#161B22" stroke="#30363D" stroke-width="0.75"/>
-      <polygon points="169,62 149,72 149,90 169,80" fill="#0D1117" stroke="#30363D" stroke-width="0.75"/>
-    </g>
-  </g>
-
-  <!-- Status Pill with Subtle Breathing Pulse -->
-  <g class="reveal-1" transform="translate(44, 34)">
-    <rect x="0" y="0" width="440" height="24" rx="12" fill="#161B22" stroke="#30363D"/>
-    <circle class="status-ring" cx="14" cy="12" r="4" fill="#3FB950"/>
-    <circle cx="14" cy="12" r="3.5" fill="#3FB950"/>
-    <text x="26" y="16" fill="#8B949E" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="1.2">
-      ENGINEERING LEAD  ·  PROJECT MANAGER  ·  POLYGLOT BUILDER
+  <!-- LEFT TYPOGRAPHY ZONE (bounded strictly within x=40..560) -->
+  <g transform="translate(40, 0)">
+    <circle class="status-dot" cx="4" cy="36" r="3" fill="#3FB950"/>
+    <text x="16" y="40" fill="#8B949E" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" letter-spacing="0.8">
+      ENGINEERING LEAD · PROJECT MANAGER
     </text>
-  </g>
 
-  <!-- Handle / Name with Subtle Terminal Cursor -->
-  <g class="reveal-2">
-    <text x="44" y="102" fill="#E6EDF3" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="36" font-weight="700" letter-spacing="-0.6">
+    <text x="0" y="84" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="32" font-weight="700" letter-spacing="-0.6">
       lazynerd-007
     </text>
-    <rect class="cursor" x="268" y="75" width="3" height="30" rx="1.5" fill="#58A6FF"/>
+
+    <text x="0" y="112" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">
+      Mobile, web &amp; backend systems — leading cross-functional teams that ship.
+    </text>
+
+    <text x="0" y="138" fill="#6E7681" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5">
+      ts · flutter · kotlin · next · vue · svelte · node · nest · go · python · laravel
+    </text>
   </g>
 
-  <!-- Mature Tagline -->
-  <text class="reveal-2" x="44" y="132" fill="#8B949E" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400">
-    Architecting resilient cross-platform systems, managing delivery &amp; leading cross-functional teams.
-  </text>
+  <!-- RIGHT 3x3 ISOMETRIC LATTICE (exact painter's order, bounded within x=726..850) -->
+  <g transform="translate(678, 22)">
+    <!-- (0,0) flat -->
+    <polygon points="92,44 110,35 128,44 110,53" fill="#161B22" stroke="#21262D" stroke-width="0.8"/>
+    <polygon points="92,44 110,53 110,59 92,50" fill="#11161D" stroke="#21262D" stroke-width="0.6"/>
+    <polygon points="128,44 110,53 110,59 128,50" fill="#0D1117" stroke="#21262D" stroke-width="0.6"/>
 
-  <!-- Domain Tags Footer -->
-  <g class="reveal-3" transform="translate(44, 160)" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5">
-    <text x="0" y="12" fill="#58A6FF">mobile</text>
-    <text x="50" y="12" fill="#30363D">/</text>
-    <text x="64" y="12" fill="#58A6FF">web</text>
-    <text x="94" y="12" fill="#30363D">/</text>
-    <text x="108" y="12" fill="#58A6FF">backend</text>
-    <text x="166" y="12" fill="#30363D">/</text>
-    <text x="180" y="12" fill="#3FB950">architecture</text>
-    <text x="272" y="12" fill="#30363D">/</text>
-    <text x="286" y="12" fill="#3FB950">project-management</text>
-    <text x="424" y="12" fill="#30363D">/</text>
-    <text x="438" y="12" fill="#D2A8FF">leadership</text>
+    <!-- (0,1) low dark green -->
+    <polygon points="114,43 132,34 150,43 132,52" fill="#0E4429" stroke="#238636" stroke-width="0.7"/>
+    <polygon points="114,43 132,52 132,70 114,61" fill="#0A3320" stroke="#238636" stroke-width="0.5"/>
+    <polygon points="150,43 132,52 132,70 150,61" fill="#082819" stroke="#238636" stroke-width="0.5"/>
+
+    <!-- (1,0) mid green (animated) -->
+    <g class="tile-b">
+      <polygon points="70,33 88,24 106,33 88,42" fill="#26A641" stroke="#3FB950" stroke-width="0.7"/>
+      <polygon points="70,33 88,42 88,70 70,61" fill="#006D32" stroke="#238636" stroke-width="0.5"/>
+      <polygon points="106,33 88,42 88,70 106,61" fill="#0E4429" stroke="#238636" stroke-width="0.5"/>
+    </g>
+
+    <!-- (0,2) flat -->
+    <polygon points="136,66 154,57 172,66 154,75" fill="#161B22" stroke="#21262D" stroke-width="0.8"/>
+    <polygon points="136,66 154,75 154,81 136,72" fill="#11161D" stroke="#21262D" stroke-width="0.6"/>
+    <polygon points="172,66 154,75 154,81 172,72" fill="#0D1117" stroke="#21262D" stroke-width="0.6"/>
+
+    <!-- (1,1) tall bright green (animated) -->
+    <g class="tile-a">
+      <polygon points="92,30 110,21 128,30 110,39" fill="#39D353" stroke="#56D364" stroke-width="0.7"/>
+      <polygon points="92,30 110,39 110,81 92,72" fill="#26A641" stroke="#3FB950" stroke-width="0.5"/>
+      <polygon points="128,30 110,39 110,81 128,72" fill="#006D32" stroke="#238636" stroke-width="0.5"/>
+    </g>
+
+    <!-- (2,0) flat -->
+    <polygon points="48,66 66,57 84,66 66,75" fill="#161B22" stroke="#21262D" stroke-width="0.8"/>
+    <polygon points="48,66 66,75 66,81 48,72" fill="#11161D" stroke="#21262D" stroke-width="0.6"/>
+    <polygon points="84,66 66,75 66,81 84,72" fill="#0D1117" stroke="#21262D" stroke-width="0.6"/>
+
+    <!-- (1,2) forest green -->
+    <polygon points="114,63 132,54 150,63 132,72" fill="#006D32" stroke="#238636" stroke-width="0.7"/>
+    <polygon points="114,63 132,72 132,92 114,83" fill="#0E4429" stroke="#238636" stroke-width="0.5"/>
+    <polygon points="150,63 132,72 132,92 150,83" fill="#0A3320" stroke="#238636" stroke-width="0.5"/>
+
+    <!-- (2,1) accent blue (animated) -->
+    <g class="tile-c">
+      <polygon points="70,53 88,44 106,53 88,62" fill="#58A6FF" stroke="#79C0FF" stroke-width="0.7"/>
+      <polygon points="70,53 88,62 88,92 70,83" fill="#1F6FEB" stroke="#388BFD" stroke-width="0.5"/>
+      <polygon points="106,53 88,62 88,92 106,83" fill="#113A75" stroke="#1F6FEB" stroke-width="0.5"/>
+    </g>
+
+    <!-- (2,2) low mid green -->
+    <polygon points="92,78 110,69 128,78 110,87" fill="#26A641" stroke="#3FB950" stroke-width="0.7"/>
+    <polygon points="92,78 110,87 110,103 92,94" fill="#006D32" stroke="#238636" stroke-width="0.5"/>
+    <polygon points="128,78 110,87 110,103 128,94" fill="#0E4429" stroke="#238636" stroke-width="0.5"/>
   </g>
 </svg>
